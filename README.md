@@ -1,6 +1,6 @@
-<span style="color:red">
-My personal projects involving stock trading, bookkeeping, accounting, and other AI developments have been moved to private repositories. I’d be happy to walk through them and discuss the technical details during an interview or further discussions.
-</span>
+<p style="color: red;"><strong>Warning:</strong> My personal projects involving stock trading, bookkeeping, accounting, and other AI developments have been moved to private repositories. I’d be happy to walk through them and discuss the technical details during an interview or further discussions.
+</p>
+
 # Try [my personal AI Assistant](https://3.150.194.51/) #
 
 Code examples in the github repo illustrate my practical expertise with AI/ML projects: Generative AI chatbots, RAG application, Langchain chain implemention, tracing with LangSmith, predictive analytics, and other AI-powered solutions. Below is the small description for each of them.
