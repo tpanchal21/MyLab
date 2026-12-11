@@ -1,5 +1,6 @@
-<p style="color: red;"> My personal projects involving stock trading, bookkeeping, accounting, and other AI developments have been moved to private repositories. I’d be happy to walk through them and discuss the technical details during an interview or further discussions.
-</p>
+<span style="color:red">
+My personal projects involving stock trading, bookkeeping, accounting, and other AI developments have been moved to private repositories. I’d be happy to walk through them and discuss the technical details during an interview or further discussions.
+</span>
 
 # Try [my personal AI Assistant](https://3.150.194.51/) #
 
